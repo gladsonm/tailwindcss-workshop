@@ -5,6 +5,7 @@
 
   "tailwindStylesheet": "./src/styles/index.css",
   "tailwindPreserveWhitespace": true,
+  "tailwindFunctions": ["tw"],
 
   "plugins": ["prettier-plugin-tailwindcss"]
 }
